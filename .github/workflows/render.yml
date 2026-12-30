@@ -13,7 +13,18 @@ jobs:
     steps:
       - uses: actions/checkout@v4
       - uses: actions/checkout@v4
-        with: {repository: sabaghanbarlo-hash/tiny-french-youtube, path: rig}
+        timeout-minutes: 10
+        with:
+          repository: sabaghanbarlo-hash/tiny-french-youtube
+          path: rig
+          filter: blob:none
+          sparse-checkout: |
+            story
+            explainer
+            frchars
+            assets
+            cards
+            scenes
       - uses: actions/checkout@v4
         with: {repository: sabaghanbarlo-hash/tiny-french, path: site}
       - uses: actions/setup-python@v5

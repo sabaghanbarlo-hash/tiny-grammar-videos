@@ -37,8 +37,12 @@ jobs:
         run: |
           mkdir -p videos
           cp lessons/*.py rig/explainer/
-          python rig/explainer/engine.py a1_01 $PWD/videos/ua-01-my-name-is-v2.mp4
-          python rig/explainer/engine.py a1_02 $PWD/videos/ua-02-nationality-and-home-v2.mp4
+          python rig/explainer/engine.py a2_01 $PWD/videos/ub-01-arriving-in-a-new-city-v2.mp4
+          python rig/explainer/engine.py a2_02 $PWD/videos/ub-02-how-long-have-you-lived-here-v2.mp4
+          python rig/explainer/engine.py b1_01 $PWD/videos/uc-01-the-story-of-my-life-v2.mp4
+          python rig/explainer/engine.py b1_02 $PWD/videos/uc-02-what-had-happened-v2.mp4
+          python rig/explainer/engine.py b2_01 $PWD/videos/ud-01-living-abroad-v2.mp4
+          python rig/explainer/engine.py b2_02 $PWD/videos/ud-02-stereotypes-and-identity-v2.mp4
       - name: Publish
         env:
           GH_TOKEN: ${{ github.token }}

@@ -37,16 +37,16 @@ jobs:
         run: |
           mkdir -p videos
           cp lessons/*.py rig/explainer/
-          python rig/explainer/engine.py tc_01 $PWD/videos/cs-tc-001-v2.mp4
-          python rig/explainer/engine.py tc_02 $PWD/videos/cs-tc-002-v2.mp4
-          python rig/explainer/engine.py tc_03 $PWD/videos/cs-tc-003-v2.mp4
-          python rig/explainer/engine.py tc_04 $PWD/videos/cs-tc-004-v2.mp4
-          python rig/explainer/engine.py tc_05 $PWD/videos/cs-tc-005-v2.mp4
-          python rig/explainer/engine.py tc_06 $PWD/videos/cs-tc-006-v2.mp4
-          python rig/explainer/engine.py tc_07 $PWD/videos/cs-tc-007-v2.mp4
-          python rig/explainer/engine.py tc_08 $PWD/videos/cs-tc-008-v2.mp4
-          python rig/explainer/engine.py tc_09 $PWD/videos/cs-tc-009-v2.mp4
-          python rig/explainer/engine.py tc_10 $PWD/videos/cs-tc-010-v2.mp4
+          python rig/explainer/engine.py t1_01 $PWD/videos/cs-t1-001-v2.mp4
+          python rig/explainer/engine.py t1_02 $PWD/videos/cs-t1-002-v2.mp4
+          python rig/explainer/engine.py t1_03 $PWD/videos/cs-t1-003-v2.mp4
+          python rig/explainer/engine.py t1_04 $PWD/videos/cs-t1-004-v2.mp4
+          python rig/explainer/engine.py t1_05 $PWD/videos/cs-t1-005-v2.mp4
+          python rig/explainer/engine.py t1_06 $PWD/videos/cs-t1-006-v2.mp4
+          python rig/explainer/engine.py t1_07 $PWD/videos/cs-t1-007-v2.mp4
+          python rig/explainer/engine.py t1_08 $PWD/videos/cs-t1-008-v2.mp4
+          python rig/explainer/engine.py t1_09 $PWD/videos/cs-t1-009-v2.mp4
+          python rig/explainer/engine.py t1_10 $PWD/videos/cs-t1-010-v2.mp4
       - name: Publish
         env:
           GH_TOKEN: ${{ github.token }}

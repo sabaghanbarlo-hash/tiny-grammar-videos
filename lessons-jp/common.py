@@ -34,3 +34,5 @@ def x(scene,say,rows,**k):
 def cl(say,rows,**k): return x('class',say,rows,pose='point',**k)
 def head(say,rows): return x('intro','n こんにちは！|'+say,rows,wave=True)
 def end(): return outro('Great work! Say today’s phrases out loud once more.')
+
+def q(question,hint,answer,sub=""): return quiz(question,hint,answer,sub)

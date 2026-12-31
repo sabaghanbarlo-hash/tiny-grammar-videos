@@ -34,16 +34,16 @@ jobs:
         run: |
           mkdir -p videos
           cp lessons-jp/* rig/explainer/
-          python rig/explainer/engine.py jtc_01 $PWD/videos/jp-tc-001-v2.mp4
-          python rig/explainer/engine.py jtc_02 $PWD/videos/jp-tc-002-v2.mp4
-          python rig/explainer/engine.py jtc_03 $PWD/videos/jp-tc-003-v2.mp4
-          python rig/explainer/engine.py jtc_04 $PWD/videos/jp-tc-004-v2.mp4
-          python rig/explainer/engine.py jtc_05 $PWD/videos/jp-tc-005-v2.mp4
-          python rig/explainer/engine.py jtc_06 $PWD/videos/jp-tc-006-v2.mp4
-          python rig/explainer/engine.py jtc_07 $PWD/videos/jp-tc-007-v2.mp4
-          python rig/explainer/engine.py jtc_08 $PWD/videos/jp-tc-008-v2.mp4
-          python rig/explainer/engine.py jtc_09 $PWD/videos/jp-tc-009-v2.mp4
-          python rig/explainer/engine.py jtc_10 $PWD/videos/jp-tc-010-v2.mp4
+          python rig/explainer/engine.py jt1_01 $PWD/videos/jp-t1-001-v2.mp4
+          python rig/explainer/engine.py jt1_02 $PWD/videos/jp-t1-002-v2.mp4
+          python rig/explainer/engine.py jt1_03 $PWD/videos/jp-t1-003-v2.mp4
+          python rig/explainer/engine.py jt1_04 $PWD/videos/jp-t1-004-v2.mp4
+          python rig/explainer/engine.py jt1_05 $PWD/videos/jp-t1-005-v2.mp4
+          python rig/explainer/engine.py jt1_06 $PWD/videos/jp-t1-006-v2.mp4
+          python rig/explainer/engine.py jt1_07 $PWD/videos/jp-t1-007-v2.mp4
+          python rig/explainer/engine.py jt1_08 $PWD/videos/jp-t1-008-v2.mp4
+          python rig/explainer/engine.py jt1_09 $PWD/videos/jp-t1-009-v2.mp4
+          python rig/explainer/engine.py jt1_10 $PWD/videos/jp-t1-010-v2.mp4
       - name: Publish
         env:
           GH_TOKEN: ${{ github.token }}
